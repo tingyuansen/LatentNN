@@ -1,5 +1,7 @@
 # LatentNN
 
+[![DOI](https://img.shields.io/badge/DOI-10.33232%2F001c.159559-blue)](https://doi.org/10.33232/001c.159559)
+
 **Correcting Attenuation Bias in Neural Networks for Astronomical Applications**
 
 ## The Problem: Why Astronomical ML is Different
@@ -48,7 +50,7 @@ where $x_{\mathrm{latent}}$ are learnable parameters initialized at the observed
 
 For theoretical details, derivations, and extensive validation, see:
 
-> Ting, Y.-S. (2025). "Why Machine Learning Models Systematically Underestimate Extreme Values II: How to Fix It with LatentNN". arXiv:2512.23138
+> Ting, Y.-S. (2026). "Why Machine Learning Models Systematically Underestimate Extreme Values II: How to Fix It with LatentNN". The Open Journal of Astrophysics, 9. [doi:10.33232/001c.159559](https://doi.org/10.33232/001c.159559) ([arXiv:2512.23138](https://arxiv.org/abs/2512.23138))
 
 ## Installation
 
@@ -202,17 +204,26 @@ Pedagogical notebooks demonstrating the method:
 ## Citation
 
 ```bibtex
-@article{Ting2025_LatentNN,
-    author = {Ting, Yuan-Sen},
-    title = "{Why Machine Learning Models Systematically Underestimate Extreme Values II: How to Fix It with LatentNN}",
-    journal = {arXiv e-prints},
-    year = 2025,
-    eprint = {2512.23138},
-    archivePrefix = {arXiv},
-    primaryClass = {astro-ph.IM}
+@ARTICLE{2026OJAp....959559T,
+       author = {{Ting}, Yuan-Sen},
+        title = "{Why Machine Learning Models Systematically Underestimate Extreme Values II: How to Fix It with LatentNN}",
+      journal = {The Open Journal of Astrophysics},
+     keywords = {Instrumentation and Methods for Astrophysics, Solar and Stellar Astrophysics, Machine Learning},
+         year = 2026,
+        month = mar,
+       volume = {9},
+        pages = {59559},
+          doi = {10.33232/001c.159559},
+archivePrefix = {arXiv},
+       eprint = {2512.23138},
+ primaryClass = {astro-ph.IM},
+       adsurl = {https://scixplorer.org/abs/2026OJAp....959559T},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
 }
 ```
 
+`CITATION.cff` has the same information in machine-readable form.
+
 ## License
 
-This code is freely available for academic use. If you use it, please cite the paper above.
+MIT License. See [LICENSE](LICENSE). If you use LatentNN in your research, please cite the paper above.

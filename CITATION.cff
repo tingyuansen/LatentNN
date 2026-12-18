@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use LatentNN in your research, please cite the paper below (preferred-citation)."
+title: "LatentNN: Correcting attenuation bias in neural networks"
+abstract: "LatentNN corrects the attenuation bias that input measurement noise causes in neural-network regression, by treating the true input values as latent variables fitted jointly with the network."
+authors:
+  - family-names: Ting
+    given-names: Yuan-Sen
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/tingyuansen/LatentNN"
+keywords:
+  - astronomy
+  - machine learning
+  - attenuation bias
+  - errors in variables
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Ting
+      given-names: Yuan-Sen
+  title: "Why Machine Learning Models Systematically Underestimate Extreme Values II: How to Fix It with LatentNN"
+  journal: "The Open Journal of Astrophysics"
+  volume: 9
+  year: 2026
+  month: 3
+  doi: "10.33232/001c.159559"
+  url: "https://doi.org/10.33232/001c.159559"
